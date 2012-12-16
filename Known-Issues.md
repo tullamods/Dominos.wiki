@@ -1,4 +1,4 @@
-### Vehicle Bar not showing up sometimes (Status: Frustrating)
+### Vehicle Bar not showing up sometimes (Status: I think its fixed now)
 This is a new issue with the Mists of Pandaria patch changes (WoW 5.0.x).  I think Dominos should handle 90% of the vehicle/override bar cases at this point, but if you are having issues, please [create a new issue](https://github.com/tullamods/Dominos/issues/new) and include the output of the /dom statedump command.
 
 ### Vanish and Shadow Dance use the same bar for paging (Status: Can't Fix)
