@@ -1,5 +1,3 @@
-# Slash Commands
-
 All commands are prefixed with `/dom` or `/dominos`
 
 ## General Commands
