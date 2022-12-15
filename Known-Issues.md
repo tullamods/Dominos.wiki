@@ -1,2 +1,0 @@
-### Cast Bar not showing up (Status: Addon Conflict)
-So far, this has been isolated to the following two addons: PitBull and XPerl.  In XPerl, you need to check the option labeled "Original Cast Bar" in the Player section of its options menu.  In PitBull, you need to un-check the Cast Bar option in the Hide Blizzard Frames section of its options menu.
