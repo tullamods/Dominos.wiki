@@ -1,5 +1,3 @@
-# Action Bar Mappings
-
 Dominos and Blizzard use different naming conventions for action bars. This is primarily because Dominos's bars are sequenced by action ID, and Blizzard's are not. You can use this table to translate between them:
 
 | Action Page | Start Action ID | Dominos Bar ID | Blizzard Frame | Dragonflight Name | Notes |
