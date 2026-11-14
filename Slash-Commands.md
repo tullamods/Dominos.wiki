@@ -8,6 +8,7 @@ All commands are prefixed with `/dom` or `/dominos`
 | config    | Toggles configuration mode |
 | lock      | Toggles configuration mode |
 | bind      | Toggles binding mode |
+| actions   | Toggles the action book |
 | help      | Shows slash command help information |
 | ?         | Shows slash command help information |
 | version   | Outputs current version of Dominos in use |
@@ -25,8 +26,7 @@ All commands are prefixed with `/dom` or `/dominos`
 | show | `frames` | Shows the given frames | No |
 | hide | `frames` | Hides the given frames | No |
 | toggle | `frames` | Shows frames that are hidden, hides frames that are not | No |
-| numbars | `number` | Sets how many action bars to split action buttons between. A value of 1 will give you a single action bar with 120 buttons, a value of 120 will give you 120 bars with one button each. | No |
-| numbuttons | `number` | Gives you `floor(120/number)` action bars with `number` buttons each. So `/dom numbuttons 10` will give you 12 bars with ten buttons each. | No |
+| abs | `<bars>X<buttons>` | Sets how many action to display, and the maximum number of buttons per bar. Example: 10x12 will give you 10 bars of twelve buttons each, 6x24 will give you six bars of 24 buttons each, and 24x6 will give you twenty-four bars of six buttons each. | No |
 
 `frames` can be a space separated list of any of the following
 
